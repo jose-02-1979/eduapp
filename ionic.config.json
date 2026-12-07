@@ -1,0 +1,7 @@
+{
+  "name": "eduapp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

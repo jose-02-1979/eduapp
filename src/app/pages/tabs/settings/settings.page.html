@@ -1,0 +1,30 @@
+<ion-content class="app-pagina ion-padding">
+  <h1>🎨 Personalizar</h1>
+
+  <div class="app-card">
+    <label>Color principal</label><br />
+    <input type="color" [(ngModel)]="s.color" (ngModelChange)="guardar()" />
+  </div>
+
+  <div class="app-card">
+    <label>Tipo de letra</label><br />
+    <select [(ngModel)]="s.fuente" (ngModelChange)="guardar()">
+      @for (f of fuentes; track f) {
+        <option [value]="f">{{ f }}</option>
+      }
+    </select>
+  </div>
+
+  <div class="app-card">
+    <label>Tamaño de letra: {{ s.tamano }} px</label><br />
+    <input type="range" min="12" max="28" [(ngModel)]="s.tamano" (ngModelChange)="guardar()" />
+  </div>
+
+  <div class="app-card">
+    <button class="boton" (click)="alternarContraste()">
+      {{ s.alto_contraste ? '✅ Alto contraste activado' : '⬜ Activar alto contraste' }}
+    </button>
+  </div>
+
+  <p>Los cambios se guardan en SQLite y se aplican a toda la app.</p>
+</ion-content>

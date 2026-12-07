@@ -1,0 +1,14 @@
+<ion-content class="app-pagina ion-padding">
+  <h1>📚 Lecciones</h1>
+
+  @for (c of cursos; track c.id) {
+    <div class="app-card">
+      <h2>{{ c.icono }} {{ c.titulo }}</h2>
+      <ol>
+        @for (l of c.lecciones; track l) {
+          <li>{{ l }}</li>
+        }
+      </ol>
+    </div>
+  }
+</ion-content>

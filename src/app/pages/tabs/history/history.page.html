@@ -1,0 +1,25 @@
+<ion-content class="app-pagina ion-padding">
+  <h1>🕒 Historial de accesos</h1>
+  <p>Total de accesos: {{ registros().length }}</p>
+
+  <div class="tabla">
+    <table>
+      <thead>
+        <tr><th>#</th><th>Usuario</th><th>Correo</th><th>Fecha y hora</th><th>Plataforma</th></tr>
+      </thead>
+      <tbody>
+        @for (r of registros(); track r.id) {
+          <tr>
+            <td>{{ r.id }}</td>
+            <td>{{ r.nombre }}</td>
+            <td>{{ r.correo }}</td>
+            <td>{{ r.fecha | date: 'dd/MM/yyyy HH:mm:ss' }}</td>
+            <td>{{ r.plataforma }}</td>
+          </tr>
+        } @empty {
+          <tr><td colspan="5">Aún no hay accesos</td></tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</ion-content>

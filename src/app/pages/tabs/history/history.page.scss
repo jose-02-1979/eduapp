@@ -1,0 +1,4 @@
+.tabla { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--app-card, #fff); }
+th { background: var(--ion-color-primary); color: #fff; padding: 8px; }
+td { padding: 8px; border-bottom: 1px solid #8884; text-align: center; color: var(--app-text, #1f2937); }

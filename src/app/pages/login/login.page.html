@@ -1,0 +1,14 @@
+<ion-content class="ion-padding">
+  <div class="caja">
+    <h1>📚 EduApp</h1>
+    <p>Inicie sesión</p>
+
+    <ion-item><ion-input label="Correo" labelPlacement="floating" type="email" [(ngModel)]="correo"></ion-input></ion-item>
+    <ion-item><ion-input label="Contraseña" labelPlacement="floating" type="password" [(ngModel)]="password"></ion-input></ion-item>
+
+    @if (error) { <ion-text color="danger"><p>{{ error }}</p></ion-text> }
+
+    <ion-button expand="block" (click)="entrar()">Entrar</ion-button>
+    <ion-button expand="block" fill="clear" routerLink="/register">Crear cuenta</ion-button>
+  </div>
+</ion-content>
